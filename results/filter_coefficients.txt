@@ -1,0 +1,20 @@
+Optimal Linear Filter Coefficients
+==================================================
+
+Model: E_reco = sum(a_i * sample_lo[n + (i-3)]) + bias
+
+  a[0] (sample_lo[n-3]) = -3.1911216921
+  a[1] (sample_lo[n-2]) = +16.9621184216
+  a[2] (sample_lo[n-1]) = -41.0996436853
+  a[3] (sample_lo[n+0]) = +78.8689449815
+  a[4] (sample_lo[n+1]) = -31.5782862540
+  a[5] (sample_lo[n+2]) = +11.8542660900
+  a[6] (sample_lo[n+3]) = -3.4354979626
+
+  bias = -0.0726611506
+
+Normalization: y_phys = y_norm * 81.0522 + 5.9276
+
+Figures of Merit (Test Set):
+  Mean of (reco-true)/true = -0.021056
+  RMS  of (reco-true)/true = 2.893877
